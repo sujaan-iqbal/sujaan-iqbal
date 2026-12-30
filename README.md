@@ -1,7 +1,7 @@
 <!-- Mountain Quest: animated README preview -->
 <p align="center">
   <img
-    src="assets/mountain-quest-preview.gif"
+    src="Animated Pink-Hooded Girl’s Twilight Walk.gif"
     alt="A pink pixel adventurer walking through a mountain landscape"
     width="720"
   />

@@ -17,18 +17,18 @@ Open `index.html` in a browser. No dependencies or build step.
 3. Open **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**.
 5. Select `main` and `/ (root)`, then Save.
-6. After GitHub Pages publishes, your game will be available at `https://YOUR_USERNAME.github.io/mountain-quest/`.
+6. After GitHub Pages publishes, your game will be available at `https://sujaan-iqbal.github.io/mountain-quest/`.
 
 ## Add it to your profile README
 Replace the URL with your published GitHub Pages URL:
 
 ```html
 <div align="center">
-  <a href="https://YOUR_USERNAME.github.io/mountain-quest/">
-    <img src="https://YOUR_USERNAME.github.io/mountain-quest/preview.png" alt="Play Sujaan's Mountain Quest" width="700">
+  <a href="https://sujaan-iqbal.github.io/mountain-quest/">
+    <img src="https://sujaan-iqbal.github.io/mountain-quest/preview.png" alt="Play Sujaan's Mountain Quest" width="700">
   </a>
   <br>
-  <a href="https://YOUR_USERNAME.github.io/mountain-quest/">▶ PLAY MOUNTAIN QUEST</a>
+  <a href="https://sujaan-iqbal.github.io/mountain-quest/">▶ PLAY MOUNTAIN QUEST</a>
 </div>
 ```
 
